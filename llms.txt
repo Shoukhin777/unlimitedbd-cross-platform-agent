@@ -1,0 +1,18 @@
+# UnlimitedBD Cross Platform Agent
+
+> Collect bounded read-only local CPU, memory and volume snapshots and append them to an operator-selected JSONL observation file.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: A symbolic operator-selected agent ID, trusted local directory and finite sample count/interval; optional append-only local observation file.
+
+Outputs: Timestamped local resource snapshots with CPU count, available physical memory where supported and volume capacity.
+
+Limits: No remote control, command execution, hostname, user IDs, network discovery, credential collection, background daemon or remote uploads. Linux and Windows physical memory support; other platforms may return unavailable. File rotation is operator-managed.
